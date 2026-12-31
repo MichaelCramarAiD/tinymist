@@ -269,14 +269,14 @@
     "@types/ws": "^8.5.5",
     "@vscode/test-electron": "^2.3.9",
     "@vscode/vsce": "^2.22.0",
-    "glob": "^8.1.0",
+    "glob": "^15.0.14",
     "mocha": "^10.2.0",
     "typescript": "^5.2.2"
   },
   "dependencies": {
-    "cross-spawn": "^7.0.3",
+    "cross-spawn": "^7.1.1",
     "node-fetch": "^3.3.2",
     "vscode-variables": "^0.1.3",
-    "ws": "^8.13.0"
+    "ws": "^8.23.4"
   }
 }

@@ -1533,7 +1533,7 @@
     "node-fetch": "^3.3.2",
     "vscode-languageclient": "^9.0.0",
     "tinymist-web": "link:../../crates/tinymist",
-    "ws": "^8.13.0"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@types/chai": "^5.0.1",
