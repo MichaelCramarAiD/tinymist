@@ -30,6 +30,6 @@
   },
   "devDependencies": {
     "typescript": "^5.0.0",
-    "turbo": "^2.3.3"
+    "turbo": "^2.9.14"
   }
 }
